@@ -1,0 +1,6 @@
+{
+  "name": "مصحّح البرومبت القانوني المصري",
+  "description": "أداة متخصصة لتحسين وتصحيح صياغة الأسئلة والبرومبتات القانونية المصرية وتحويلها من العامية إلى صياغة قانونية مهنية من ستة أقسام جاهزة للنسخ والمشاركة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
